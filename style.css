@@ -1,0 +1,7 @@
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1220);--ink:light-dark(#0E1B2C,#eef2f7);--muted:light-dark(#5B6472,#a9b3c1);--line:light-dark(#E7E9EE,#223047);--band:#0E1B2C;--acc:#FFD43B}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+header{background:var(--band);color:#fff;padding:28px 20px}header div,main,footer{max-width:760px;margin:0 auto}
+header a{color:var(--acc);font-weight:700;text-decoration:none}h1{font:800 36px/1.1 system-ui,sans-serif;margin:10px 0 0}
+main{padding:20px}h2{font-size:22px;margin:32px 0 8px}p,li{max-width:70ch}table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-top:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+.draft{background:#FFF3C4;color:#0E1B2C;padding:12px 16px;border-radius:12px;font-weight:600}.muted{color:var(--muted)}footer{padding:20px;color:var(--muted);font-size:14px}
+@media(max-width:600px){h1{font-size:30px}td,th{display:block;border:0;padding:2px 0}tr{display:block;border-top:1px solid var(--line);padding:8px 0}}
