@@ -5,3 +5,4 @@ header a{color:var(--acc);font-weight:700;text-decoration:none}h1{font:800 36px/
 main{padding:20px}h2{font-size:22px;margin:32px 0 8px}p,li{max-width:70ch}table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-top:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
 .draft{background:#FFF3C4;color:#0E1B2C;padding:12px 16px;border-radius:12px;font-weight:600}.muted{color:var(--muted)}footer{padding:20px;color:var(--muted);font-size:14px}
 @media(max-width:600px){h1{font-size:30px}td,th{display:block;border:0;padding:2px 0}tr{display:block;border-top:1px solid var(--line);padding:8px 0}}
+.brand{display:inline-flex;align-items:center;gap:10px}.brand img{border-radius:9px}.hero{border-radius:20px;display:block;margin-bottom:6px}
